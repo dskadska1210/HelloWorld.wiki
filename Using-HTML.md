@@ -11,7 +11,22 @@ HTML로 위키 작성하기
 <i>기울임</i>
 <u>밑줄</u>
 
+<br>
+
+<code>print("Hello World")</code>
+
+<pre> javascript function hello() { console.log("Hello, Wiki!"); } </pre>
+
+
+<a href="https://www.naver.com">네이버로 이동</a>
+
+
+
+
+
 <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="100px" height="100px">
+
+<hr>
 
 <details>
 <summary>접기/펼치기</summary>
