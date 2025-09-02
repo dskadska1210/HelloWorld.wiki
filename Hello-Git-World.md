@@ -41,3 +41,32 @@
 1. 순서 있는 목록
 2. 두 번째 항목
 3. 세 번째 항목
+
+```python
+def hello():
+    print("Hello, Wiki!")
+```
+
+``` C++
+#include <iostream>
+using namespace std;
+int main(){
+    cout << "Hello World" << endl;
+}
+```
+
+[구글로 이동](https://google.com)
+
+
+[이미지]
+
+![GitHub 로고](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)
+
+
+
+[표]
+
+| 이름   | 역할       | 비고     |
+|--------|------------|----------|
+| 홍길동 | 프론트엔드 | 리뷰어   |
+| 이몽룡 | 백엔드     | 팀장     |
