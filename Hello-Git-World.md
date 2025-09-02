@@ -62,6 +62,9 @@ int main(){
 
 ![GitHub 로고](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)
 
+이미지의 경우 드래그앤 드롭이 가능하다
+
+![스크린샷00000](https://github.com/user-attachments/assets/6d7e2b56-9b7f-4bff-abd1-067a15304f92)
 
 
 [표]
